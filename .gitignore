@@ -6,8 +6,6 @@ __pycache__/
 dist/
 build/
 venv/
-.env
-.env.local
 
 # Node
 node_modules/
@@ -24,7 +22,6 @@ data/processed/*.json
 !data/raw/.gitkeep
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -43,3 +40,4 @@ npm-debug.log*
 # Deploy
 deployment/
 .vercel
+config.bat
